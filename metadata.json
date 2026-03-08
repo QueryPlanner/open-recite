@@ -1,0 +1,5 @@
+{
+  "name": "Kokoro TTS Mobile",
+  "description": "A mobile application for text-to-speech generation using the Kokoro API. Supports extracting text from URLs using Gemini.",
+  "requestFramePermissions": []
+}
